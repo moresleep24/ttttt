@@ -14,6 +14,9 @@ var db *sql.DB
 
 
 
+
+
+
 type timeResponse struct {
 	Time      string `json:"time"`
 	Timestamp int64  `json:"timestamp"`
